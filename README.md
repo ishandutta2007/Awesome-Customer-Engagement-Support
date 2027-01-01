@@ -46,6 +46,7 @@ The table below outlines leading commercial SaaS customer engagement, ticketing,
 | **[Front](https://front.com/)** | ~$1.7B Valuation ($100M+ ARR) | $19 / seat / month (Starter tier, billed annually; min 2 seats) | 7-day free trial; full access to shared email inboxes, internal commenting, assignments, and collision detection | Collaborative inbox bridging email and helpdesk capabilities with multi-user conversation threading, internal @mentions, and workflow automation. |
 | **[Help Scout](https://www.helpscout.com/)** | ~$100M+ Valuation (Bootstrapped / Profitable, ~$30M+ ARR) | $22 / user / month (Standard tier, billed annually) | 15-day free trial; full access to 2 mailboxes, 1 Docs knowledge base site, Beacon live chat, and customer profiles | Simplicity-first customer support tool that feels like a natural personal email inbox with collision detection, saved replies, and knowledge base documentation. |
 | **[Gladly](https://www.gladly.com/)** | ~$600M Valuation | $180 / user / month (Hero tier, annual commitment, min 10 seats) | 14-day sandbox guided trial upon sales consultation | Radically people-centered customer service platform tracking lifelong conversation histories across SMS, voice, email, and chat without separate ticket IDs. |
+| **[QuatroChat](https://quatrochat.com)** | Independent | €19/month net for 1,000 AI replies; live chat is free | Free live chat, shared inbox and team; 100 free AI replies | Live chat and shared team inbox for online stores, with optional AI replies. |
 
 ---
 
